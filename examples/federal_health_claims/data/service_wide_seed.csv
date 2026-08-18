@@ -1,0 +1,20 @@
+source_id,period,metric_key,value,unit,quote,status,note
+pses_2024_statcan_daily,2024,pses_psych_healthy_pct,59,pct,"59% of federal public servants described their workplace as being psychologically healthy",seed_verified,service-wide anchor; per-agency values come from the open dataset
+pses_2024_statcan_daily,2022,pses_psych_healthy_pct,68,pct,"a drop from 68% in 2022",seed_verified,
+pses_2024_statcan_daily,2024,pses_high_stress_pct,24,pct,"Close to one-quarter (24%) of all federal public servants said that they experienced high or very high levels of stress in their jobs",seed_verified,
+pses_2024_statcan_daily,2024,pses_job_satisfaction_pct,77,pct,"were satisfied with their job (77%)",seed_verified,
+pses_2024_statcan_daily,2022,pses_job_satisfaction_pct,81,pct,"the job satisfaction rate has fallen somewhat since 2022, when it stood at 81%",seed_verified,
+pses_2024_statcan_daily,2024,pses_mh_supervisor_support_pct,81,pct,"81% of employees said that their immediate supervisor supported their mental health and well-being",seed_verified,
+pses_2024_statcan_daily,2024,pses_respondents,186635,count,"186,635 employees in 93 federal departments and agencies responded",seed_verified,
+pses_2024_statcan_daily,2024,pses_orgs,93,count,"93 federal departments and agencies",seed_verified,
+pses_2024_statcan_daily,2024,pses_response_rate_pct,50.5,pct,"for a response rate of 50.5%",seed_verified,
+pshcp_aa_annual_2024,2024H1,pshcp_claims_paid_cad,1008000000,cad,"From January to June 2024, the PSHCP paid over 15.7 million services totaling over $1,008M",seed_verified,2024 report covers Jan-Jun only (administrator transition); full-year figures in 2025 report
+pshcp_aa_annual_2024,2024H1,pshcp_services_count,15700000,count,"From January to June 2024, the PSHCP paid over 15.7 million services totaling over $1,008M",seed_verified,
+policy_options_di,2020,di_new_claims_mental_pct,50,pct,"more than half of those who went on long-term disability during the pandemic suffered depression and other mental health issues",seed_verified,reported as 'more than half'; stored as 50 (floor); confirm exact share against DI board reports
+policy_options_di,1990s,di_new_claims_mental_pct,24,pct,"mental health claims ... have more than doubled since the 1990s, when they made up 24 per cent of all claims",seed_verified,definitional changes across decades; treat as directional
+policy_options_di,2021,di_covered_lives,255000,count,"the biggest in Canada and provides coverage for 255,000 public servants",seed_verified,
+hc_eas_about,2025,eas_client_orgs,90,count,"Health Canada offers its Employee Assistance Program (EAP) to employees and family members in over 90 federal organizations",seed_verified,stored as 90 (floor of '90+'); roster phase enumerates the actual list
+hc_eas_about,2025,eas_covered_employees,265000,count,"265,000+ federal public service employees",seed_verified,plus RCMP; CAF members (~75k) and veterans (~300k) under related programs
+pbo_sick_leave_2014,2011-12,avg_sick_days,11.5,days,"the average number of paid sick days taken by public sector workers is closer to 11.5",seed_verified,dated; per-department table in the same report ranged 7.7 to 13+
+pbo_sick_leave_2014,2011-12,sick_leave_salary_cost_cad,871000000,cad,"The salary paid for sick days amounted to $871 million in 2011-12",seed_verified,PBO also found little incremental fiscal cost (most sick leave not backfilled)
+canadalife_pshcp_booklet,2024,pshcp_mh_practitioner_max_cad,5000,cad,"mental health practitioner annual maximum per the July 2023 plan modernization",unverified,widely reported plan parameter; verify exact wording/amount against the member booklet before citing

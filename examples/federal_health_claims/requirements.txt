@@ -1,0 +1,7 @@
+# Pipeline runtime
+anthropic>=0.116.0
+# AgentGuard SDK dependency (repo root provides agentguard itself)
+tiktoken>=0.5
+
+# Dev
+pytest>=7.0

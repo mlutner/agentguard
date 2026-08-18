@@ -94,6 +94,15 @@ License:            MIT
 
 ---
 
+## Examples
+
+- [`examples/federal_health_claims/`](examples/federal_health_claims/) — a full guarded
+  multi-agent research pipeline: ~100 federal organizations, public health/claims data
+  harvested into SQLite, roster/scout/extract/verify/insight agent fan-outs each wrapped in
+  `@guard`, with per-run cost accounting and skeptic-reviewed insights.
+
+---
+
 ## License
 
 MIT

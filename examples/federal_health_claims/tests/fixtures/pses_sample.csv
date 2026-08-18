@@ -1,0 +1,11 @@
+LEVEL1ID,LEVEL2ID,LEVEL3ID,LEVEL4ID,LEVEL5ID,SURVEYR,BYCOND,DEMCODE,DESCRIP_E,DESCRIP_F,QUESTION,TITLE_E,TITLE_F,ANSWER1,ANSWER2,POSITIVE,NEUTRAL,NEGATIVE,ANSCOUNT
+0,0,0,0,0,2024,,,Public Service,Fonction publique,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,59,21,20,186635
+14,0,0,0,0,2024,,,Health Canada,Santé Canada,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,63,20,17,5200
+14,0,0,0,0,2024,,,Health Canada,Santé Canada,Q57,"In general, my level of work-related stress is:",Mon niveau de stress lié au travail est :,,,45,30,25,5200
+26,0,0,0,0,2024,,,Canada Border Services Agency,Agence des services frontaliers du Canada,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,52,22,26,7100
+26,0,0,0,0,2024,,,Canada Border Services Agency,Agence des services frontaliers du Canada,Q63,"Having carefully read the definition of harassment, have you been the victim of harassment on the job in the past 12 months?",Définition du harcèlement...,14,86,,,,7100
+14,2,0,0,0,2024,,,Health Canada - Some Branch,Santé Canada - Direction,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,70,15,15,800
+26,0,0,0,0,2024,,2011,Canada Border Services Agency,Agence des services frontaliers du Canada,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,50,25,25,3000
+71,0,0,0,0,2024,,,Northern Pipeline Agency,Administration du pipe-line du Nord,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,9999,9999,9999,15
+88,0,0,0,0,2024,,,Some Unknown Board,Conseil inconnu,Q55,My workplace is psychologically healthy.,Mon milieu de travail est sain sur le plan psychologique.,,,61,20,19,222
+14,0,0,0,0,2024,,,Health Canada,Santé Canada,Q99,I like the colour of my office walls.,J'aime la couleur des murs.,,,80,10,10,5200

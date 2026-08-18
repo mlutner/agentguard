@@ -1,0 +1,22 @@
+metric_key,label,unit,level,direction,preferred_source,definition
+pses_psych_healthy_pct,Workplace described as psychologically healthy (% positive),pct,agency,higher_is_better,pses_2024_open_data,PSES question on whether the respondent would describe their workplace as psychologically healthy
+pses_high_stress_pct,High or very high work-related stress (%),pct,agency,higher_is_worse,pses_2024_open_data,PSES work-related stress question; share answering high/very high (negative share of the stress item)
+pses_emotional_exhaustion_pct,Emotionally drained after work (% agreeing),pct,agency,higher_is_worse,pses_2024_open_data,PSES emotional exhaustion / burnout proxy item
+pses_harassment_pct,Experienced harassment in past 12 months (%),pct,agency,higher_is_worse,pses_2024_open_data,PSES harassment victimization item
+pses_job_satisfaction_pct,Satisfied with job (% positive),pct,agency,higher_is_better,pses_2024_open_data,PSES job satisfaction item
+pses_mh_supervisor_support_pct,Supervisor supports mental health (% positive),pct,agency,higher_is_better,pses_2024_open_data,PSES immediate-supervisor mental health support item
+pses_respondents,PSES respondents,count,service_wide,neutral,pses_2024_statcan_daily,Number of survey respondents
+pses_orgs,Organizations participating in PSES,count,service_wide,neutral,pses_2024_statcan_daily,Number of departments/agencies surveyed
+pses_response_rate_pct,PSES response rate,pct,service_wide,neutral,pses_2024_statcan_daily,Survey response rate
+headcount,Employees,count,agency,neutral,population_by_dept,Population of the federal public service employed by the organization
+avg_sick_days,Average paid sick days per employee per year,days,agency,higher_is_worse,pbo_sick_leave_2014,Paid sick leave usage per FTE
+sick_leave_salary_cost_cad,Salary cost of paid sick days,cad,service_wide,neutral,pbo_sick_leave_2014,Estimated salary paid for sick days across the public service
+eap_utilization_pct,EAP utilization rate,pct,agency,neutral,ati_search,Cases opened as share of covered population (Health Canada EAS reporting; via ATIP)
+eas_client_orgs,Organizations served by Health Canada EAS,count,service_wide,neutral,hc_eas_about,Count of federal organizations whose EAP is delivered by Health Canada EAS
+eas_covered_employees,Employees covered by Health Canada EAS,count,service_wide,neutral,hc_eas_about,Public service employees with access to HC EAS-delivered EAP
+di_new_claims_mental_pct,Mental-health share of new DI claims,pct,service_wide,higher_is_worse,policy_options_di,Share of new long-term disability claims attributed to mental-health conditions (represented employees plan)
+di_covered_lives,Disability Insurance Plan covered lives,count,service_wide,neutral,policy_options_di,Employees covered by the Sun Life-administered DI plan
+pshcp_claims_paid_cad,PSHCP claims paid,cad,service_wide,neutral,pshcp_aa_annual_2024,Dollar value of claims paid under the Public Service Health Care Plan in the period
+pshcp_services_count,PSHCP services paid,count,service_wide,neutral,pshcp_aa_annual_2024,Number of services/claim lines paid in the period
+pshcp_mh_practitioner_max_cad,PSHCP annual maximum for mental-health practitioners,cad,service_wide,neutral,canadalife_pshcp_booklet,Plan-design parameter: annual eligible maximum for psychologists/social workers/psychotherapists per covered person
+geca_lost_time_claims,GECA lost-time claims,count,agency,higher_is_worse,geca_fwcs,Accepted workers' compensation lost-time claims for the organization (via ATIP)
